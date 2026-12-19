@@ -3,7 +3,7 @@
 <h1 align="center">Hi 👋, I'm Jaime, a Senior Python Developer</h1>
 <h3 align="center">A passionate frontend and back end developer</h3>
 
-<img align="right" alt="Coding" width="400" style="border-radius: 10px;" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
+<img align="right" alt="Jaime" width="300" src="https://api.dicebear.com/9.x/avataaars/svg?seed=Jaime&top=shortFlat&hairColor=2c1b18&facialHair=beardLight&facialHairProbability=100&skinColor=d08b5b&accessoriesProbability=0&clothing=hoodie&clothesColor=0e75b6&backgroundColor=b6e3f4&radius=50">
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=bernabecj&label=Profile%20views&color=0e75b6&style=flat" alt="bernabecj" /> </p>
 
